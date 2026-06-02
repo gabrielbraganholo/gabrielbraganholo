@@ -12,7 +12,7 @@ I am currently in my 3rd semester at <a href="https://www.ufn.edu.br/">Universid
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,django,c,cs,spring,java,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=python,django,java,spring,c,cs,git,github,mysql,vscode,idea" />
 
 </div>
 
