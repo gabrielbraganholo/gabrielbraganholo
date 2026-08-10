@@ -44,10 +44,25 @@ I am currently in my 4th semester at <a href="https://www.ufn.edu.br/">Universid
 
 ###
 
+---
+
 ## Projects
 
-### [Spotify Playlist Exporter](https://github.com/seu-usuario/project)
-A Python application that integrates with the Spotify Web API using OAuth 2.0 and direct HTTP requests to export playlist data into CSV files without relying on third-party Spotify libraries.
+### [Spotify Playlist Exporter](https://github.com/gabrielbraganholo/spotify-playlist-exporter)
 
-### [PokeType](https://github.com/seu-usuario/another-project)
-A full-stack application built with React and FastAPI that integrates external REST APIs, processes Pokémon data, and analyzes individual and shared team weaknesses using Pokémon GO's type effectiveness system.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat\&logo=python\&logoColor=white)
+![Requests](https://img.shields.io/badge/Requests-2C2C2C?style=flat)
+![Spotify Web API](https://img.shields.io/badge/Spotify%20Web%20API-1DB954?style=flat\&logo=spotify\&logoColor=white)
+![OAuth 2.0](https://img.shields.io/badge/OAuth%202.0-000000?style=flat)
+
+A Python application that exports Spotify playlists to CSV using the Spotify Web API, OAuth 2.0, and direct HTTP requests.
+
+### [PokeType](https://github.com/gabrielbraganholo/PokeType)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat\&logo=python\&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat\&logo=fastapi\&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat\&logo=react\&logoColor=61DAFB)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat\&logo=sqlite\&logoColor=white)
+
+A full-stack Pokémon GO team analysis tool built with React and FastAPI, using external APIs to calculate individual and shared team weaknesses.
+
