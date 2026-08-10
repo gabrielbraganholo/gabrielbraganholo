@@ -44,3 +44,10 @@ I am currently in my 4th semester at <a href="https://www.ufn.edu.br/">Universid
 
 ###
 
+## Projects
+
+### [Spotify Playlist Exporter](https://github.com/seu-usuario/project)
+A Python application that integrates with the Spotify Web API using OAuth 2.0 and direct HTTP requests to export playlist data into CSV files without relying on third-party Spotify libraries.
+
+### [PokeType](https://github.com/seu-usuario/another-project)
+A full-stack application built with React and FastAPI that integrates external REST APIs, processes Pokémon data, and analyzes individual and shared team weaknesses using Pokémon GO's type effectiveness system.
