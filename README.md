@@ -13,7 +13,7 @@ I am currently in my 4th semester at <a href="https://www.ufn.edu.br/">Universid
 <h4 align="left">- Languages / Frameworks</h4>
 
 <p align="left">
-  <img height="35" src="https://skillicons.dev/icons?i=python,django,java,spring,c,cs" />
+  <img height="35" src="https://skillicons.dev/icons?i=python,django,java,c" />
 </p>
 
 ##
@@ -21,7 +21,7 @@ I am currently in my 4th semester at <a href="https://www.ufn.edu.br/">Universid
 <h4 align="left">- Technologies</h4>
 
 <p align="left">
-  <img height="35" src="https://skillicons.dev/icons?i=git,github,mysql" />
+  <img height="35" src="https://skillicons.dev/icons?i=git,github,mysql,docker" />
 </p>
 
 ##
