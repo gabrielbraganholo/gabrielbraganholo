@@ -5,7 +5,7 @@
 </h3>
 <br>
 <p align="justify">
-🎓 I am currently in my 4th semester at <a href="https://www.ufn.edu.br/"><b>Universidade Franciscana</b></a>. I am interested in <b>full-stack development</b> and enjoy building practical projects with <b>APIs</b> and <b>automation</b>. 🚀 I am always looking to learn new technologies and improve my skills as a developer.
+I am currently in my 4th semester at <a href="https://www.ufn.edu.br/"><b>Universidade Franciscana</b></a>. I am interested in <b>full-stack development</b> and enjoy building practical projects with <b>APIs</b> and <b>automation</b>. I am always looking to learn new technologies and improve my skills as a developer.
 </p>
 <hr>
 <h3 align="center">🧠 Languages / Frameworks</h3>
